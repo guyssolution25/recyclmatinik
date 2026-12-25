@@ -867,7 +867,7 @@ function render(){
    href="${esc(site)}"
    target="_blank"
    rel="noopener noreferrer">
-   Site web
+   ${/^bornes?\b/i.test(nom.trim()) ? "À consulter" : "Site web"}
    </a>`
    :
    ""

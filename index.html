@@ -222,6 +222,46 @@ footer button{
 @media(min-width:750px){
  .grid{grid-template-columns:repeat(3,1fr)}
 }
+.mot-fondatrice {
+  background: #fff;
+  border: 1px solid #dce8e1;
+  border-left: 4px solid #138A52;
+  border-radius: 14px;
+  padding: 22px;
+  margin: 25px 0;
+  line-height: 1.65;
+}
+
+.mot-fondatrice h2 {
+  color: #075EA8;
+  margin-top: 0;
+}
+
+.mot-fondatrice .signature {
+  text-align: right;
+  color: #138A52;
+  font-style: italic;
+}
+
+@media (min-width: 1240px) {
+  main {
+    max-width: 1320px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 0 24px;
+  }
+
+  main > section {
+    grid-column: 1;
+    min-width: 0;
+  }
+
+  .mot-fondatrice {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    align-self: start;
+  }
+}
 </style>
 </head>
 
@@ -298,7 +338,35 @@ Rechercher
 
 </section>
 
+<aside class="mot-fondatrice">
+  <h2>Le mot de la fondatrice</h2>
 
+  <h3>Pourquoi Recycl’Matinik ?</h3>
+
+  <p>Recycl’Matinik est né de ma volonté de
+  contribuer à la préservation de notre
+  territoire et de faciliter l’engagement
+  environnemental de chacun.</p>
+
+  <p>Je suis convaincue que la sensibilisation,
+  la transmission et l’accès à l’information
+  sont essentiels pour faire évoluer durablement
+  nos comportements.</p>
+
+  <p>À travers cette initiative, je souhaite
+  rendre le recyclage plus accessible et permettre
+  à chacun de devenir acteur de la préservation
+  de notre Martinique.</p>
+
+  <p>Parce que protéger notre île, c’est aussi
+  préserver l’héritage que nous laisserons
+  à nos enfants.</p>
+
+  <p class="signature">
+    <strong>Audrey Goldery</strong><br>
+    Fondatrice de Recycl’Matinik
+  </p>
+</aside>
 <section id="collecte">
 
 <h2>🚛 Demander une collecte</h2>

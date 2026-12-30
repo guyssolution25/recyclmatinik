@@ -1,4 +1,4 @@
-const CACHE_NAME = "recyclmatinik-v1";
+const CACHE_NAME = "recyclmatinik-v3-unifie-20261230";
 
 const FILES_TO_CACHE = [
   "/",
@@ -32,6 +32,9 @@ self.addEventListener("activate", event => {
 
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
+  // Flux contrôlés : aucun repli sur le cache.
+  const p = new URL(event.request.url).searchParams;
+  if (p.get("infoeco") === "1" || p.get("multifiliere") === "1") return;
 
   event.respondWith(
     fetch(event.request)
